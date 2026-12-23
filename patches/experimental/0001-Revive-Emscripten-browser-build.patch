@@ -267,9 +267,7 @@ diff --git a/src/main_menu.cpp b/src/main_menu.cpp
 index ea6f117cdc..87b778f857 100644
 --- a/src/main_menu.cpp
 +++ b/src/main_menu.cpp
-@@ -21,6 +21,6 @@
- #include <char8_t-remediation/char8_t-remediation.h>
- 
+@@ -20,4 +20,4 @@
 -#if defined(EMSCRIPTEN)
 +#if defined(__EMSCRIPTEN__)
  #include <emscripten.h>
